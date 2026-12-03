@@ -1,23 +1,22 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
+    if(s.size()!=t.size())
+        return false;
+      vector<int> ss(26,0);
+      vector<int> tt(26,0);
+      for(auto i:s)
+      {
+        ss[int(i)-97]++;;
+      }
+      for(auto i:t)
+      {
+        tt[int(i)-97]++;;
+      }
+    if(ss==tt)
+        return true;
+    else
+        return false;
 
-        vector<int> strs;
-        vector<int> strt;
-        for(auto i:s)
-        {
-            strs.push_back(int(i));
-        }
-        for(auto i:t)
-        {
-            strt.push_back(int(i));
-        }
-        sort(strs.begin(),strs.end());
-        sort(strt.begin(),strt.end());
-        if(strs==strt)
-            return true;
-        else
-            return false;
-        
     }
 };
