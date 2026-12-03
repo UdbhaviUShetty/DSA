@@ -2,10 +2,9 @@
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        if(nums.size()==1)
-            return nums[0];
+        
 
-        int ans=0;
+        int ans=nums[0];
         int left=1,right=1;
         for(int i=0;i<nums.size();i++)
         {
