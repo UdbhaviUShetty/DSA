@@ -1,27 +1,25 @@
 class Solution {
 public:
     int search(vector<int>& nums, int target) {
-
-        int l=0,h=nums.size()-1,m;
-        while(l<=h)
+        int low=0;
+        int high=nums.size()-1;
+        if(nums.empty())
+            return -1;
+        while(low<=high)
         {
-            m=(l+h)/2;
-            if(nums[m]==target)
-                return m;
+            int mid=low+(high-low)/2;
+            if(nums[mid]==target)
+                return mid;
+            else if(nums[mid]>target)
+            {
+                high=mid-1;
+            }
             else
             {
-                if(nums[m]>target)
-                {
-                    h=m-1;
-                }
-                else
-                {
-                    l=m+1;
-                }
+                low=mid+1;
             }
         }
+        return -1;
 
-    return -1;
-        
     }
 };
