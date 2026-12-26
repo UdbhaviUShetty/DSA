@@ -12,7 +12,7 @@ public:
     for(int i=0;i<32;i++)
     {
         if(binary[i]=='1')
-            ans=ans+pow(2,(binary.size()-1)-i);
+            ans=ans+(1U<<(31-i));
     }
     return ans;
         
