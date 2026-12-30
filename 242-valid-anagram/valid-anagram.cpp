@@ -7,11 +7,11 @@ public:
       vector<int> tt(26,0);
       for(auto i:s)
       {
-        ss[int(i)-97]++;;
+        ss[int(i)-97]++;
       }
       for(auto i:t)
       {
-        tt[int(i)-97]++;;
+        tt[int(i)-97]++;
       }
     if(ss==tt)
         return true;
